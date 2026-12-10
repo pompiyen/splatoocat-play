@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隱私權政策 Privacy Policy｜彩貓大戰 SpalaCat</title>
-<meta name="description" content="彩貓大戰 SpalaCat（spalacat.com）隱私權政策 / Privacy Policy / プライバシーポリシー">
+<meta name="description" content="彩貓大戰 SpalaCat（spalacat.com）隱私權政策 / Privacy Policy / プライバシーポリシー / 개인정보 처리방침 / Política de privacidad / Datenschutzerklärung">
 <link rel="canonical" href="https://spalacat.com/privacy/">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <style>
@@ -14,7 +14,7 @@
   main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
   header { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 8px; }
   header a.home { color: var(--acc); text-decoration: none; font-weight: 700; }
-  nav button { background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font: inherit; cursor: pointer; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; } nav button { background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: 999px; padding: 4px 11px; font-size: 14px; font: inherit; cursor: pointer; }
   nav button[aria-pressed="true"] { background: var(--acc); color: #241a00; border-color: var(--acc); }
   section { display: none; } section.on { display: block; }
   h1 { font-size: 1.6rem; margin: 16px 0 4px; } h2 { font-size: 1.15rem; margin: 28px 0 6px; color: var(--acc); }
@@ -28,7 +28,7 @@
 <body>
 <main>
 <header><a class="home" href="/">← 彩貓大戰 SpalaCat</a>
-<nav aria-label="Language"><button data-l="zh">中文</button> <button data-l="en">English</button> <button data-l="ja">日本語</button></nav></header>
+<nav aria-label="Language"><button data-l="zh">繁體中文</button> <button data-l="zh-Hans">简体中文</button> <button data-l="en">English</button> <button data-l="ja">日本語</button> <button data-l="ko">한국어</button> <button data-l="es">Español</button> <button data-l="pt">Português</button> <button data-l="fr">Français</button> <button data-l="de">Deutsch</button> <button data-l="it">Italiano</button> <button data-l="ru">Русский</button> <button data-l="tr">Türkçe</button> <button data-l="id">Bahasa Indonesia</button> <button data-l="vi">Tiếng Việt</button> <button data-l="th">ไทย</button></nav></header>
 
 <section id="zh" lang="zh-Hant">
 <h1>隱私權政策</h1>
@@ -140,14 +140,460 @@
 <p class="mut">本ポリシーを変更した場合は、このページの日付を更新します。</p>
 </div>
 </section>
+
+<section id="zh-Hans" lang="zh-Hans">
+<h1>隐私权政策</h1>
+<p class="mut">最后更新：2026 年 12 月 4 日</p>
+<div class="card">
+<p>彩猫大战 SpalaCat（以下称「本游戏」，网址 spalacat.com）是一款免费的网页游戏。这份政策说明我们会收集哪些数据、怎么使用，以及你可以怎么管理它们。</p>
+<h2>1. 我们收集的数据</h2>
+<ul>
+<li><b>不登录也能玩。</b>不登录时，我们不会知道你是谁。游戏会在你的浏览器存一个随机的设备编号和游戏进度（localStorage），用来保存设置、进度和统计回访。</li>
+<li><b>登录时（Google 或 Facebook）：</b>通过 Google Firebase 验证，我们会取得你的账号编号、显示名称、头像网址和登录方式，用来保存你的游戏进度、好友和排名。我们不会取得你的密码。</li>
+<li><b>游戏记录：</b>例如玩了哪些模式、对战次数、游玩时间、加载速度、设备类型（电脑／手机）、浏览器语言、从哪个链接进来（例如广告的 utm 参数）。这些数据用来了解游戏哪里好玩、哪里需要改进。</li>
+<li><b>你写给我们的留言：</b>爱心留言和 Debug 回报会存在我们的数据库，只有开发团队看得到。</li>
+<li><b>多人联机：</b>对战时，你的游戏动作和昵称会通过公开的 MQTT 转发服务器即时传给同一房间的其他玩家。请不要在昵称或聊天中放个人数据。</li>
+</ul>
+<h2>2. 我们使用的第三方服务</h2>
+<ul>
+<li><b>Google Firebase</b>（登录、云端存盘）与 <b>Google Analytics 4</b>（使用统计）</li>
+<li><b>Cloudflare Web Analytics</b>（不使用 Cookie 的流量统计）</li>
+<li><b>Cloudflare Workers</b>：根据连接判断你所在的国家／地区（只存两个字母的国家代码，用来统计各国的游玩情况；不保存 IP 地址）。</li>
+<li><b>Meta 像素（Meta Pixel）</b>：用来衡量 Facebook／Instagram 广告的成效，例如有多少人从广告进来、开始对战或完成一场；也用来<b>再营销</b>，也就是在 Facebook／Instagram 上，把彩猫大战的广告再给来过这个网站的人看。送给 Meta 的是浏览器信息、这台设备的随机编号和游戏事件（例如开始对战），不包含你的名字或 Email。Meta 可能依它自己的政策使用这些数据。我们的广告只投给成年人。</li>
+<li><b>PayPal</b>：处理赞助付款。你的卡号和付款数据由 PayPal 处理，我们看不到；我们只会收到付款是否完成、金额和币别。</li>
+<li><b>GitHub Pages</b>：网站主机，可能记录一般的连接纪录（例如 IP 地址）。</li>
+</ul>
+<p>这些服务各有自己的隐私权政策。我们不会出售你的个人数据。</p>
+<h2>3. Cookie 与类似技术</h2>
+<p>本游戏使用浏览器保存空间（localStorage）保存进度和设置；Google Analytics 和 Meta 像素可能使用 Cookie 或类似技术。你可以在浏览器设置中封锁或清除它们，游戏大部分功能仍可使用。</p><h3>不想被用来投广告</h3><p>按下面的按钮，这个浏览器就不会再加载 Meta 像素，也不会被加进再营销名单，游戏照常可以玩。浏览器开了 Global Privacy Control（GPC）时也会自动关掉。换浏览器或清除浏览器数据后要再按一次。你也可以到 Facebook 的<a href="https://www.facebook.com/adpreferences/" rel="noopener">广告偏好设置</a>管理你看到的广告。</p><p class="adopt" data-off="已关闭（不用来投广告）" data-on="打开中" data-boff="关掉「用来投广告」" data-bon="重新打开"><span class="mut">目前：<b class="st"></b></span> <button type="button"></button></p>
+<h2>4. 儿童</h2>
+<p>本游戏适合全年龄游玩，但不是专为 13 岁以下儿童设计，也不会刻意收集儿童的个人数据。赞助功能需要成人操作。如果你认为我们收到了儿童的个人数据，请联系我们，我们会删除。</p>
+<h2>5. 保存与删除</h2>
+<p>登录账号的数据会保存到你要求删除为止；不登录的数据只存在你的浏览器，清除浏览器数据就会删除。想删除账号和相关数据，请写信给我们，我们会在 30 天内处理。</p>
+<h2>6. 你的权利</h2>
+<p>你可以要求查找、更正、删除你的个人数据，或要求停止使用。依你所在地区的法律（例如中国《个人信息保护法》、欧盟 GDPR），你可能还有其他权利。</p>
+<h2>7. 联系我们</h2>
+<p>电子邮件：<a href="mailto:hello@spalacat.com">hello@spalacat.com</a></p>
+<p class="mut">政策有变更时，我们会更新这一页的日期。</p>
+</div>
+</section>
+
+<section id="ko" lang="ko">
+<h1>개인정보 처리방침</h1>
+<p class="mut">최종 업데이트: 2026년 12월 4일</p>
+<div class="card">
+<p>SpalaCat(이하 "게임", spalacat.com)은 무료 웹 게임입니다. 이 방침은 어떤 데이터를 수집하고 어떻게 사용하며, 여러분이 어떻게 관리할 수 있는지 설명합니다.</p>
+<h2>1. 수집하는 데이터</h2>
+<ul>
+<li><b>로그인하지 않아도 플레이할 수 있습니다.</b> 이 경우 저희는 여러분이 누구인지 알 수 없습니다. 설정과 진행 상황을 저장하고 재방문을 집계하기 위해 무작위 기기 ID와 진행 상황을 브라우저(localStorage)에 저장합니다.</li>
+<li><b>로그인한 경우(Google 또는 Facebook):</b> Google Firebase 인증을 통해 계정 ID, 표시 이름, 프로필 사진 URL, 로그인 방식을 받아 진행 상황, 친구, 랭킹을 저장하는 데 사용합니다. 비밀번호는 받지 않습니다.</li>
+<li><b>플레이 데이터:</b> 플레이한 모드, 대전 횟수, 플레이 시간, 로딩 속도, 기기 종류(PC/모바일), 브라우저 언어, 유입 링크(예: 광고의 utm 파라미터) 등. 게임의 재미있는 점과 고칠 점을 파악하는 데 사용합니다.</li>
+<li><b>보내 주신 메시지:</b> 응원 메시지와 버그 신고는 데이터베이스에 저장되며 개발팀만 볼 수 있습니다.</li>
+<li><b>온라인 대전:</b> 대전 중 게임 내 동작과 닉네임은 공개 MQTT 중계 서버를 통해 같은 방의 플레이어에게 실시간으로 전달됩니다. 닉네임이나 채팅에 개인정보를 쓰지 마세요.</li>
+</ul>
+<h2>2. 이용하는 외부 서비스</h2>
+<ul>
+<li><b>Google Firebase</b>(로그인, 클라우드 저장)와 <b>Google 애널리틱스 4</b>(이용 통계)</li>
+<li><b>Cloudflare Web Analytics</b>(쿠키를 쓰지 않는 방문 통계)</li>
+<li><b>Cloudflare Workers</b>: 접속 정보로 국가/지역을 판별합니다(국가별 플레이 통계를 위해 두 글자 국가 코드만 저장하며, IP 주소는 저장하지 않습니다).</li>
+<li><b>Meta 픽셀</b>: Facebook/Instagram 광고 성과(광고로 들어온 사람 수, 대전 시작·완료 수 등)를 측정합니다. 또한 <b>리타기팅</b>, 즉 이 사이트를 방문한 사람에게 Facebook/Instagram에서 SpalaCat 광고를 다시 보여 주는 데에도 사용합니다. Meta로 전송되는 것은 브라우저 정보, 이 기기의 무작위 ID, 게임 이벤트(대전 시작 등)이며 이름이나 이메일은 포함되지 않습니다. Meta는 자체 정책에 따라 이 데이터를 사용할 수 있습니다. 광고는 성인에게만 노출됩니다.</li>
+<li><b>PayPal</b>: 후원 결제를 처리합니다. 카드 및 결제 정보는 PayPal이 처리하며 저희는 볼 수 없습니다. 저희가 받는 것은 결제 완료 여부, 금액, 통화뿐입니다.</li>
+<li><b>GitHub Pages</b>: 사이트 호스팅. 일반적인 서버 로그(IP 주소 등)가 기록될 수 있습니다.</li>
+</ul>
+<p>각 서비스에는 각자의 개인정보 처리방침이 있습니다. 저희는 여러분의 개인정보를 판매하지 않습니다.</p>
+<h2>3. 쿠키 및 유사 기술</h2>
+<p>게임은 진행 상황과 설정 저장에 브라우저 저장소(localStorage)를 사용합니다. Google 애널리틱스와 Meta 픽셀은 쿠키 또는 유사 기술을 사용할 수 있습니다. 브라우저 설정에서 차단하거나 삭제할 수 있으며, 대부분의 기능은 그대로 이용할 수 있습니다.</p><h3>광고 활용 거부</h3><p>아래 버튼을 누르면 이 브라우저에서는 Meta 픽셀을 불러오지 않고 리타기팅 대상에도 추가되지 않습니다. 게임은 평소처럼 즐길 수 있습니다. 브라우저가 Global Privacy Control(GPC)을 보내면 자동으로 꺼집니다. 브라우저를 바꾸거나 브라우저 데이터를 지우면 다시 눌러 주세요. Facebook의 <a href="https://www.facebook.com/adpreferences/" rel="noopener">광고 기본 설정</a>에서도 보이는 광고를 관리할 수 있습니다.</p><p class="adopt" data-off="꺼짐(광고에 사용 안 함)" data-on="켜짐" data-boff="광고 활용 끄기" data-bon="다시 켜기"><span class="mut">현재: <b class="st"></b></span> <button type="button"></button></p>
+<h2>4. 아동</h2>
+<p>게임은 전 연령이 즐길 수 있지만 만 13세 미만 아동을 대상으로 만든 것은 아니며, 아동의 개인정보를 의도적으로 수집하지 않습니다. 후원은 성인이 해야 합니다. 아동의 개인정보를 받았다고 생각되면 연락 주세요. 삭제하겠습니다.</p>
+<h2>5. 보관 및 삭제</h2>
+<p>로그인한 계정의 데이터는 삭제를 요청할 때까지 보관합니다. 로그인하지 않고 플레이한 데이터는 브라우저에만 있으며 브라우저 데이터를 지우면 삭제됩니다. 계정과 관련 데이터를 삭제하려면 이메일로 요청해 주세요. 30일 이내에 처리합니다.</p>
+<h2>6. 이용자의 권리</h2>
+<p>개인정보의 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 거주 지역의 법률(예: 대한민국 개인정보 보호법, EU GDPR)에 따라 추가 권리가 있을 수 있습니다.</p>
+<h2>7. 문의</h2>
+<p>이메일: <a href="mailto:hello@spalacat.com">hello@spalacat.com</a></p>
+<p class="mut">방침이 바뀌면 이 페이지의 날짜를 업데이트합니다.</p>
+</div>
+</section>
+
+<section id="es" lang="es">
+<h1>Política de privacidad</h1>
+<p class="mut">Última actualización: 4 de diciembre de 2026</p>
+<div class="card">
+<p>SpalaCat («el juego», spalacat.com) es un juego gratuito para navegador. Esta política explica qué datos recopilamos, cómo los usamos y cómo puedes controlarlos.</p>
+<h2>1. Datos que recopilamos</h2>
+<ul>
+<li><b>Puedes jugar sin iniciar sesión.</b> En ese caso no sabemos quién eres. El juego guarda en tu navegador (localStorage) un ID de dispositivo aleatorio y tu progreso para conservar tus ajustes y tu avance y para contar las visitas repetidas.</li>
+<li><b>Si inicias sesión (Google o Facebook):</b> a través de Google Firebase Authentication recibimos tu ID de cuenta, nombre visible, URL de la foto de perfil y método de inicio de sesión, para guardar tu progreso, tus amigos y tu clasificación. Nunca recibimos tu contraseña.</li>
+<li><b>Datos de juego:</b> por ejemplo, modos jugados, número de partidas, tiempo de juego, velocidad de carga, tipo de dispositivo (ordenador/móvil), idioma del navegador y el enlace desde el que llegaste (por ejemplo, parámetros utm de anuncios). Los usamos para saber qué es divertido y qué hay que mejorar.</li>
+<li><b>Mensajes que nos envías:</b> los comentarios y los informes de errores se guardan en nuestra base de datos y solo los ve el equipo de desarrollo.</li>
+<li><b>Multijugador en línea:</b> durante las partidas, tus acciones en el juego y tu apodo se transmiten en tiempo real a los jugadores de la misma sala mediante servidores públicos de retransmisión MQTT. No pongas datos personales en tu apodo ni en el chat.</li>
+</ul>
+<h2>2. Servicios de terceros</h2>
+<ul>
+<li><b>Google Firebase</b> (inicio de sesión, guardado en la nube) y <b>Google Analytics 4</b> (estadísticas de uso)</li>
+<li><b>Cloudflare Web Analytics</b> (estadísticas de tráfico sin cookies)</li>
+<li><b>Cloudflare Workers</b>: deduce tu país o región a partir de la conexión (solo se guarda el código de país de dos letras, para estadísticas de juego por país; la dirección IP no se almacena).</li>
+<li><b>Píxel de Meta</b>: mide los resultados de nuestros anuncios en Facebook/Instagram, como cuántas personas llegan desde un anuncio, empiezan o terminan una partida. También lo usamos para <b>remarketing</b>: mostrar anuncios de SpalaCat en Facebook/Instagram a quienes han visitado este sitio. A Meta se envía información del navegador, el ID aleatorio de este dispositivo y eventos del juego (como empezar una partida), nunca tu nombre ni tu correo. Meta puede usar estos datos según sus propias políticas. Nuestros anuncios solo se muestran a adultos.</li>
+<li><b>PayPal</b>: procesa las donaciones. Los datos de tu tarjeta y del pago los gestiona PayPal y nosotros nunca los vemos; solo recibimos si el pago se completó, el importe y la moneda.</li>
+<li><b>GitHub Pages</b>: aloja el sitio y puede guardar registros estándar del servidor (como direcciones IP).</li>
+</ul>
+<p>Cada servicio tiene su propia política de privacidad. No vendemos tus datos personales.</p>
+<h2>3. Cookies y tecnologías similares</h2>
+<p>El juego usa el almacenamiento del navegador (localStorage) para el progreso y los ajustes. Google Analytics y el píxel de Meta pueden usar cookies o tecnologías similares. Puedes bloquearlas o borrarlas en los ajustes del navegador; la mayor parte del juego seguirá funcionando.</p><h3>No usar mis datos para anuncios</h3><p>Pulsa el botón de abajo y este navegador dejará de cargar el píxel de Meta y no se añadirá a listas de remarketing; el juego funciona igual. También se desactiva automáticamente si tu navegador envía Global Privacy Control (GPC). Si cambias de navegador o borras sus datos, vuelve a pulsarlo. También puedes gestionar los anuncios que ves en las <a href="https://www.facebook.com/adpreferences/" rel="noopener">preferencias de anuncios</a> de Facebook.</p><p class="adopt" data-off="desactivado (no se usa para anuncios)" data-on="activado" data-boff="Desactivar el uso para anuncios" data-bon="Volver a activar"><span class="mut">Ahora: <b class="st"></b></span> <button type="button"></button></p>
+<h2>4. Menores</h2>
+<p>El juego es apto para todas las edades, pero no está dirigido a menores de 13 años y no recopilamos a sabiendas datos personales de menores. Las donaciones debe hacerlas un adulto. Si crees que hemos recibido datos personales de un menor, contáctanos y los eliminaremos.</p>
+<h2>5. Conservación y eliminación</h2>
+<p>Los datos de las cuentas con sesión iniciada se conservan hasta que pidas eliminarlos. Los datos de jugar sin iniciar sesión solo están en tu navegador y se borran al borrar sus datos. Para eliminar tu cuenta y los datos relacionados, escríbenos por correo; respondemos en un plazo de 30 días.</p>
+<h2>6. Tus derechos</h2>
+<p>Puedes solicitar el acceso, la rectificación o la supresión de tus datos personales, u oponerte a su uso. Según dónde vivas (por ejemplo, en virtud del RGPD de la UE o de la legislación de tu país), puedes tener derechos adicionales.</p>
+<h2>7. Contacto</h2>
+<p>Correo: <a href="mailto:hello@spalacat.com">hello@spalacat.com</a></p>
+<p class="mut">Si esta política cambia, actualizaremos la fecha de esta página.</p>
+</div>
+</section>
+
+<section id="pt" lang="pt">
+<h1>Política de Privacidade</h1>
+<p class="mut">Última atualização: 4 de dezembro de 2026</p>
+<div class="card">
+<p>SpalaCat (“o jogo”, spalacat.com) é um jogo gratuito para navegador. Esta política explica quais dados coletamos, como os usamos e como você pode controlá-los.</p>
+<h2>1. Dados que coletamos</h2>
+<ul>
+<li><b>Você pode jogar sem entrar na conta.</b> Nesse caso, não sabemos quem você é. O jogo guarda no seu navegador (localStorage) um ID aleatório do dispositivo e o seu progresso, para manter suas configurações e seu avanço e contar visitas de retorno.</li>
+<li><b>Se você entrar (Google ou Facebook):</b> pelo Google Firebase Authentication recebemos o ID da conta, o nome de exibição, a URL da foto de perfil e o método de login, para salvar seu progresso, amigos e ranking. Nunca recebemos sua senha.</li>
+<li><b>Dados de jogo:</b> como modos jogados, número de partidas, tempo de jogo, velocidade de carregamento, tipo de dispositivo (computador/celular), idioma do navegador e o link de onde você veio (por exemplo, parâmetros utm de anúncios). Usamos esses dados para entender o que é divertido e o que precisa melhorar.</li>
+<li><b>Mensagens que você nos envia:</b> comentários e relatos de bugs ficam no nosso banco de dados e só a equipe de desenvolvimento os vê.</li>
+<li><b>Multijogador online:</b> durante as partidas, suas ações no jogo e seu apelido são retransmitidos em tempo real aos jogadores da mesma sala por servidores públicos de retransmissão MQTT. Não coloque dados pessoais no apelido nem no chat.</li>
+</ul>
+<h2>2. Serviços de terceiros</h2>
+<ul>
+<li><b>Google Firebase</b> (login, salvamento na nuvem) e <b>Google Analytics 4</b> (estatísticas de uso)</li>
+<li><b>Cloudflare Web Analytics</b> (estatísticas de tráfego sem cookies)</li>
+<li><b>Cloudflare Workers</b>: identifica seu país ou região pela conexão (só o código de país de duas letras é guardado, para estatísticas por país; o endereço IP não é armazenado).</li>
+<li><b>Pixel da Meta</b>: mede os resultados dos nossos anúncios no Facebook/Instagram, como quantas pessoas chegam por um anúncio, começam ou terminam uma partida. Também o usamos para <b>remarketing</b>: mostrar anúncios do SpalaCat no Facebook/Instagram a quem já visitou este site. O que vai para a Meta são informações do navegador, o ID aleatório deste dispositivo e eventos do jogo (como iniciar uma partida), não seu nome nem e-mail. A Meta pode usar esses dados conforme as próprias políticas. Nossos anúncios são exibidos apenas para adultos.</li>
+<li><b>PayPal</b>: processa as doações. Os dados do cartão e do pagamento ficam com o PayPal e nós nunca os vemos; só recebemos se o pagamento foi concluído, o valor e a moeda.</li>
+<li><b>GitHub Pages</b>: hospeda o site e pode manter registros padrão do servidor (como endereços IP).</li>
+</ul>
+<p>Cada serviço tem a própria política de privacidade. Não vendemos seus dados pessoais.</p>
+<h2>3. Cookies e tecnologias semelhantes</h2>
+<p>O jogo usa o armazenamento do navegador (localStorage) para o progresso e as configurações. O Google Analytics e o Pixel da Meta podem usar cookies ou tecnologias semelhantes. Você pode bloqueá-los ou apagá-los nas configurações do navegador; a maior parte do jogo continua funcionando.</p><h3>Não usar meus dados para anúncios</h3><p>Toque no botão abaixo e este navegador deixará de carregar o Pixel da Meta e não entrará em listas de remarketing; o jogo funciona normalmente. Ele também é desativado automaticamente quando o navegador envia o Global Privacy Control (GPC). Se trocar de navegador ou apagar os dados dele, toque de novo. Você também pode gerenciar os anúncios que vê nas <a href="https://www.facebook.com/adpreferences/" rel="noopener">preferências de anúncios</a> do Facebook.</p><p class="adopt" data-off="desativado (não usado para anúncios)" data-on="ativado" data-boff="Desativar uso para anúncios" data-bon="Reativar"><span class="mut">Agora: <b class="st"></b></span> <button type="button"></button></p>
+<h2>4. Crianças</h2>
+<p>O jogo é adequado para todas as idades, mas não é voltado a menores de 13 anos e não coletamos intencionalmente dados pessoais de crianças. As doações devem ser feitas por um adulto. Se você acredita que recebemos dados pessoais de uma criança, fale conosco e os apagaremos.</p>
+<h2>5. Retenção e exclusão</h2>
+<p>Os dados de contas conectadas são mantidos até você pedir a exclusão. Os dados de quem joga sem entrar ficam só no navegador e são apagados quando você limpa os dados dele. Para excluir sua conta e os dados relacionados, envie um e-mail; respondemos em até 30 dias.</p>
+<h2>6. Seus direitos</h2>
+<p>Você pode pedir acesso, correção ou exclusão dos seus dados pessoais, ou que deixemos de usá-los. Conforme onde você mora (por exemplo, pela LGPD no Brasil ou pelo RGPD na UE), você pode ter direitos adicionais.</p>
+<h2>7. Contato</h2>
+<p>E-mail: <a href="mailto:hello@spalacat.com">hello@spalacat.com</a></p>
+<p class="mut">Se esta política mudar, atualizaremos a data nesta página.</p>
+</div>
+</section>
+
+<section id="fr" lang="fr">
+<h1>Politique de confidentialité</h1>
+<p class="mut">Dernière mise à jour : 4 décembre 2026</p>
+<div class="card">
+<p>SpalaCat (« le jeu », spalacat.com) est un jeu gratuit sur navigateur. Cette politique explique quelles données nous collectons, comment nous les utilisons et comment tu peux les contrôler.</p>
+<h2>1. Données collectées</h2>
+<ul>
+<li><b>Tu peux jouer sans te connecter.</b> Dans ce cas, nous ne savons pas qui tu es. Le jeu enregistre dans ton navigateur (localStorage) un identifiant d’appareil aléatoire et ta progression, pour conserver tes réglages et ton avancée et compter les visites de retour.</li>
+<li><b>Si tu te connectes (Google ou Facebook) :</b> via Google Firebase Authentication, nous recevons ton identifiant de compte, ton nom affiché, l’URL de ta photo de profil et ta méthode de connexion, pour sauvegarder ta progression, tes amis et ton classement. Nous ne recevons jamais ton mot de passe.</li>
+<li><b>Données de jeu :</b> par exemple les modes joués, le nombre de parties, le temps de jeu, la vitesse de chargement, le type d’appareil (ordinateur/mobile), la langue du navigateur et le lien d’origine (par exemple les paramètres utm des publicités). Elles nous servent à comprendre ce qui est amusant et ce qu’il faut améliorer.</li>
+<li><b>Messages que tu nous envoies :</b> les avis et rapports de bugs sont stockés dans notre base de données et ne sont visibles que par l’équipe de développement.</li>
+<li><b>Multijoueur en ligne :</b> pendant les parties, tes actions et ton pseudo sont transmis en temps réel aux joueurs du même salon via des serveurs relais MQTT publics. Ne mets pas d’informations personnelles dans ton pseudo ou le chat.</li>
+</ul>
+<h2>2. Services tiers</h2>
+<ul>
+<li><b>Google Firebase</b> (connexion, sauvegarde dans le cloud) et <b>Google Analytics 4</b> (statistiques d’utilisation)</li>
+<li><b>Cloudflare Web Analytics</b> (statistiques de trafic sans cookies)</li>
+<li><b>Cloudflare Workers</b> : déduit ton pays ou ta région à partir de la connexion (seul le code pays à deux lettres est conservé, pour des statistiques par pays ; l’adresse IP n’est pas stockée).</li>
+<li><b>Pixel Meta</b> : mesure les résultats de nos publicités Facebook/Instagram, par exemple combien de personnes arrivent depuis une pub, lancent ou terminent une partie. Nous l’utilisons aussi pour le <b>reciblage</b> : montrer des publicités SpalaCat sur Facebook/Instagram aux personnes qui ont visité ce site. Ce qui est envoyé à Meta : des informations sur le navigateur, l’identifiant aléatoire de cet appareil et des événements de jeu (comme le début d’une partie), jamais ton nom ni ton e-mail. Meta peut utiliser ces données selon ses propres règles. Nos publicités ne s’adressent qu’aux adultes.</li>
+<li><b>PayPal</b> : traite les dons. Tes données de carte et de paiement sont gérées par PayPal et nous ne les voyons jamais ; nous recevons seulement le statut du paiement, le montant et la devise.</li>
+<li><b>GitHub Pages</b> : héberge le site et peut conserver des journaux serveur standard (comme les adresses IP).</li>
+</ul>
+<p>Chaque service a sa propre politique de confidentialité. Nous ne vendons pas tes données personnelles.</p>
+<h2>3. Cookies et technologies similaires</h2>
+<p>Le jeu utilise le stockage du navigateur (localStorage) pour la progression et les réglages. Google Analytics et le pixel Meta peuvent utiliser des cookies ou des technologies similaires. Tu peux les bloquer ou les effacer dans les réglages du navigateur ; l’essentiel du jeu fonctionne toujours.</p><h3>Refuser l’utilisation publicitaire</h3><p>Appuie sur le bouton ci-dessous : ce navigateur ne chargera plus le pixel Meta et ne sera plus ajouté aux listes de reciblage ; le jeu fonctionne normalement. Il est aussi désactivé automatiquement si ton navigateur envoie le signal Global Privacy Control (GPC). Si tu changes de navigateur ou effaces ses données, appuie de nouveau. Tu peux aussi gérer les publicités que tu vois dans les <a href="https://www.facebook.com/adpreferences/" rel="noopener">préférences publicitaires</a> de Facebook.</p><p class="adopt" data-off="désactivé (pas utilisé pour la pub)" data-on="activé" data-boff="Désactiver l’usage publicitaire" data-bon="Réactiver"><span class="mut">Actuellement : <b class="st"></b></span> <button type="button"></button></p>
+<h2>4. Enfants</h2>
+<p>Le jeu convient à tous les âges mais ne s’adresse pas aux enfants de moins de 13 ans, et nous ne collectons pas sciemment de données personnelles d’enfants. Les dons doivent être faits par un adulte. Si tu penses que nous avons reçu des données personnelles d’un enfant, contacte-nous et nous les supprimerons.</p>
+<h2>5. Conservation et suppression</h2>
+<p>Les données des comptes connectés sont conservées jusqu’à ce que tu demandes leur suppression. Les données de jeu sans connexion restent uniquement dans ton navigateur et disparaissent quand tu effaces ses données. Pour supprimer ton compte et les données associées, écris-nous ; nous répondons sous 30 jours.</p>
+<h2>6. Tes droits</h2>
+<p>Tu peux demander l’accès à tes données personnelles, leur rectification ou leur effacement, ou t’opposer à leur utilisation. Selon l’endroit où tu vis (par exemple en vertu du RGPD dans l’UE), tu peux disposer d’autres droits.</p>
+<h2>7. Contact</h2>
+<p>E-mail : <a href="mailto:hello@spalacat.com">hello@spalacat.com</a></p>
+<p class="mut">Si cette politique change, nous mettrons à jour la date de cette page.</p>
+</div>
+</section>
+
+<section id="de" lang="de">
+<h1>Datenschutzerklärung</h1>
+<p class="mut">Zuletzt aktualisiert: 4. Dezember 2026</p>
+<div class="card">
+<p>SpalaCat („das Spiel“, spalacat.com) ist ein kostenloses Browserspiel. Diese Erklärung beschreibt, welche Daten wir erheben, wie wir sie nutzen und wie du sie steuern kannst.</p>
+<h2>1. Welche Daten wir erheben</h2>
+<ul>
+<li><b>Du kannst ohne Anmeldung spielen.</b> Dann wissen wir nicht, wer du bist. Das Spiel speichert eine zufällige Geräte-ID und deinen Fortschritt in deinem Browser (localStorage), um Einstellungen und Fortschritt zu behalten und wiederkehrende Besuche zu zählen.</li>
+<li><b>Wenn du dich anmeldest (Google oder Facebook):</b> Über Google Firebase Authentication erhalten wir deine Konto-ID, deinen Anzeigenamen, die URL deines Profilbilds und die Anmeldemethode, um Fortschritt, Freunde und Ranglisten zu speichern. Dein Passwort erhalten wir nie.</li>
+<li><b>Spieldaten:</b> etwa gespielte Modi, Anzahl der Matches, Spielzeit, Ladegeschwindigkeit, Gerätetyp (Computer/Handy), Browsersprache und der Link, über den du gekommen bist (z. B. utm-Parameter von Anzeigen). Damit verstehen wir, was Spaß macht und was verbessert werden muss.</li>
+<li><b>Nachrichten an uns:</b> Feedback und Fehlerberichte werden in unserer Datenbank gespeichert und sind nur für das Entwicklerteam sichtbar.</li>
+<li><b>Online-Mehrspieler:</b> Während eines Matches werden deine Spielaktionen und dein Spitzname über öffentliche MQTT-Relay-Server in Echtzeit an die Spieler im selben Raum übertragen. Bitte schreib keine persönlichen Daten in Spitznamen oder Chat.</li>
+</ul>
+<h2>2. Dienste von Drittanbietern</h2>
+<ul>
+<li><b>Google Firebase</b> (Anmeldung, Cloud-Speicherstände) und <b>Google Analytics 4</b> (Nutzungsstatistiken)</li>
+<li><b>Cloudflare Web Analytics</b> (Besucherstatistik ohne Cookies)</li>
+<li><b>Cloudflare Workers</b>: ermittelt dein Land bzw. deine Region aus der Verbindung (gespeichert wird nur der zweistellige Ländercode für Statistiken pro Land; die IP-Adresse wird nicht gespeichert).</li>
+<li><b>Meta-Pixel</b>: misst den Erfolg unserer Facebook-/Instagram-Anzeigen, etwa wie viele Leute über eine Anzeige kommen, ein Match starten oder beenden. Wir nutzen es auch für <b>Remarketing</b>: Besuchern dieser Website SpalaCat-Anzeigen auf Facebook/Instagram zu zeigen. An Meta gehen Browserinformationen, die zufällige ID dieses Geräts und Spielereignisse (z. B. Matchstart) – nicht dein Name oder deine E-Mail. Meta kann diese Daten nach eigenen Richtlinien nutzen. Unsere Anzeigen richten sich nur an Erwachsene.</li>
+<li><b>PayPal</b>: wickelt Spenden ab. Karten- und Zahlungsdaten verarbeitet PayPal, wir sehen sie nie; wir erfahren nur, ob die Zahlung abgeschlossen wurde, den Betrag und die Währung.</li>
+<li><b>GitHub Pages</b>: hostet die Website und speichert möglicherweise übliche Server-Logs (z. B. IP-Adressen).</li>
+</ul>
+<p>Jeder Dienst hat eine eigene Datenschutzerklärung. Wir verkaufen deine personenbezogenen Daten nicht.</p>
+<h2>3. Cookies und ähnliche Technologien</h2>
+<p>Das Spiel nutzt den Browserspeicher (localStorage) für Fortschritt und Einstellungen. Google Analytics und das Meta-Pixel können Cookies oder ähnliche Technologien verwenden. Du kannst sie in den Browsereinstellungen blockieren oder löschen; das meiste im Spiel funktioniert weiterhin.</p><h3>Werbenutzung widersprechen</h3><p>Tippe auf den Button unten: Dieser Browser lädt dann kein Meta-Pixel mehr und landet auf keiner Remarketing-Liste; das Spiel läuft ganz normal. Sendet dein Browser Global Privacy Control (GPC), ist es automatisch aus. Nach einem Browserwechsel oder dem Löschen der Browserdaten bitte erneut tippen. Die Anzeigen, die du siehst, kannst du auch in den <a href="https://www.facebook.com/adpreferences/" rel="noopener">Werbepräferenzen</a> von Facebook verwalten.</p><p class="adopt" data-off="aus (nicht für Werbung genutzt)" data-on="an" data-boff="Nutzung für Werbung ausschalten" data-bon="Wieder einschalten"><span class="mut">Aktuell: <b class="st"></b></span> <button type="button"></button></p>
+<h2>4. Kinder</h2>
+<p>Das Spiel ist für alle Altersgruppen geeignet, richtet sich aber nicht an Kinder unter 13 Jahren, und wir erheben wissentlich keine personenbezogenen Daten von Kindern. Spenden müssen von Erwachsenen getätigt werden. Wenn du glaubst, dass wir Daten eines Kindes erhalten haben, kontaktiere uns – wir löschen sie.</p>
+<h2>5. Speicherdauer und Löschung</h2>
+<p>Daten angemeldeter Konten werden gespeichert, bis du die Löschung verlangst. Daten aus dem Spielen ohne Anmeldung liegen nur in deinem Browser und werden gelöscht, wenn du die Browserdaten löschst. Um dein Konto und zugehörige Daten zu löschen, schreib uns eine E-Mail; wir antworten innerhalb von 30 Tagen.</p>
+<h2>6. Deine Rechte</h2>
+<p>Du kannst Auskunft, Berichtigung oder Löschung deiner personenbezogenen Daten verlangen oder ihrer Nutzung widersprechen. Je nach Wohnort (z. B. nach der DSGVO in der EU) hast du weitere Rechte.</p>
+<h2>7. Kontakt</h2>
+<p>E-Mail: <a href="mailto:hello@spalacat.com">hello@spalacat.com</a></p>
+<p class="mut">Ändert sich diese Erklärung, aktualisieren wir das Datum auf dieser Seite.</p>
+</div>
+</section>
+
+<section id="it" lang="it">
+<h1>Informativa sulla privacy</h1>
+<p class="mut">Ultimo aggiornamento: 4 dicembre 2026</p>
+<div class="card">
+<p>SpalaCat (“il gioco”, spalacat.com) è un gioco gratuito per browser. Questa informativa spiega quali dati raccogliamo, come li usiamo e come puoi gestirli.</p>
+<h2>1. Dati che raccogliamo</h2>
+<ul>
+<li><b>Puoi giocare senza accedere.</b> In questo caso non sappiamo chi sei. Il gioco salva nel browser (localStorage) un ID casuale del dispositivo e i tuoi progressi, per conservare impostazioni e avanzamento e contare le visite di ritorno.</li>
+<li><b>Se accedi (Google o Facebook):</b> tramite Google Firebase Authentication riceviamo ID account, nome visualizzato, URL dell’immagine del profilo e metodo di accesso, per salvare progressi, amici e classifiche. Non riceviamo mai la tua password.</li>
+<li><b>Dati di gioco:</b> ad esempio modalità giocate, numero di partite, tempo di gioco, velocità di caricamento, tipo di dispositivo (computer/telefono), lingua del browser e link di provenienza (ad esempio i parametri utm degli annunci). Li usiamo per capire cosa diverte e cosa va migliorato.</li>
+<li><b>Messaggi che ci invii:</b> commenti e segnalazioni di bug sono salvati nel nostro database e li vede solo il team di sviluppo.</li>
+<li><b>Multigiocatore online:</b> durante le partite, le tue azioni e il tuo nickname vengono trasmessi in tempo reale ai giocatori della stessa stanza tramite server relay MQTT pubblici. Non inserire dati personali nel nickname o nella chat.</li>
+</ul>
+<h2>2. Servizi di terze parti</h2>
+<ul>
+<li><b>Google Firebase</b> (accesso, salvataggi nel cloud) e <b>Google Analytics 4</b> (statistiche di utilizzo)</li>
+<li><b>Cloudflare Web Analytics</b> (statistiche di traffico senza cookie)</li>
+<li><b>Cloudflare Workers</b>: ricava il tuo paese o regione dalla connessione (si conserva solo il codice paese di due lettere, per statistiche per paese; l’indirizzo IP non viene salvato).</li>
+<li><b>Pixel di Meta</b>: misura i risultati dei nostri annunci su Facebook/Instagram, ad esempio quante persone arrivano da un annuncio, iniziano o finiscono una partita. Lo usiamo anche per il <b>remarketing</b>: mostrare annunci di SpalaCat su Facebook/Instagram a chi ha visitato questo sito. A Meta vengono inviati informazioni sul browser, l’ID casuale di questo dispositivo ed eventi di gioco (come l’inizio di una partita), mai il tuo nome o la tua email. Meta può usare questi dati secondo le proprie regole. I nostri annunci sono mostrati solo ad adulti.</li>
+<li><b>PayPal</b>: gestisce le donazioni. I dati della carta e del pagamento li tratta PayPal e noi non li vediamo mai; riceviamo solo l’esito del pagamento, l’importo e la valuta.</li>
+<li><b>GitHub Pages</b>: ospita il sito e può conservare i normali log del server (come gli indirizzi IP).</li>
+</ul>
+<p>Ogni servizio ha la propria informativa sulla privacy. Non vendiamo i tuoi dati personali.</p>
+<h2>3. Cookie e tecnologie simili</h2>
+<p>Il gioco usa la memoria del browser (localStorage) per progressi e impostazioni. Google Analytics e il Pixel di Meta possono usare cookie o tecnologie simili. Puoi bloccarli o cancellarli nelle impostazioni del browser; gran parte del gioco continua a funzionare.</p><h3>Non usare i miei dati per la pubblicità</h3><p>Premi il pulsante qui sotto: questo browser non caricherà più il Pixel di Meta e non verrà aggiunto alle liste di remarketing; il gioco funziona come sempre. Si disattiva anche in automatico se il browser invia Global Privacy Control (GPC). Se cambi browser o ne cancelli i dati, premilo di nuovo. Puoi gestire gli annunci che vedi anche nelle <a href="https://www.facebook.com/adpreferences/" rel="noopener">preferenze pubblicitarie</a> di Facebook.</p><p class="adopt" data-off="disattivato (non usato per la pubblicità)" data-on="attivo" data-boff="Disattiva l’uso pubblicitario" data-bon="Riattiva"><span class="mut">Ora: <b class="st"></b></span> <button type="button"></button></p>
+<h2>4. Minori</h2>
+<p>Il gioco è adatto a tutte le età ma non è rivolto ai minori di 13 anni, e non raccogliamo consapevolmente dati personali di minori. Le donazioni devono essere fatte da un adulto. Se pensi che abbiamo ricevuto dati personali di un minore, contattaci e li cancelleremo.</p>
+<h2>5. Conservazione e cancellazione</h2>
+<p>I dati degli account con accesso vengono conservati finché non ne chiedi la cancellazione. I dati del gioco senza accesso restano solo nel browser e vengono eliminati quando ne cancelli i dati. Per eliminare l’account e i dati collegati, scrivici; rispondiamo entro 30 giorni.</p>
+<h2>6. I tuoi diritti</h2>
+<p>Puoi chiedere l’accesso, la rettifica o la cancellazione dei tuoi dati personali, oppure opporti al loro uso. A seconda di dove vivi (ad esempio in base al GDPR nell’UE), potresti avere altri diritti.</p>
+<h2>7. Contatti</h2>
+<p>Email: <a href="mailto:hello@spalacat.com">hello@spalacat.com</a></p>
+<p class="mut">Se questa informativa cambia, aggiorneremo la data in questa pagina.</p>
+</div>
+</section>
+
+<section id="ru" lang="ru">
+<h1>Политика конфиденциальности</h1>
+<p class="mut">Последнее обновление: 4 декабря 2026 г.</p>
+<div class="card">
+<p>SpalaCat («игра», spalacat.com) — бесплатная браузерная игра. Здесь описано, какие данные мы собираем, как их используем и как вы можете ими управлять.</p>
+<h2>1. Какие данные мы собираем</h2>
+<ul>
+<li><b>Играть можно без входа в аккаунт.</b> Тогда мы не знаем, кто вы. Игра хранит в браузере (localStorage) случайный идентификатор устройства и ваш прогресс, чтобы сохранять настройки и прогресс и считать повторные визиты.</li>
+<li><b>Если вы входите (Google или Facebook):</b> через Google Firebase Authentication мы получаем идентификатор аккаунта, отображаемое имя, ссылку на фото профиля и способ входа — чтобы сохранять прогресс, друзей и рейтинг. Пароль мы никогда не получаем.</li>
+<li><b>Игровые данные:</b> например, сыгранные режимы, число боёв, время игры, скорость загрузки, тип устройства (компьютер/телефон), язык браузера и ссылка, по которой вы пришли (например, utm-метки рекламы). По ним мы понимаем, что нравится игрокам и что нужно исправить.</li>
+<li><b>Ваши сообщения нам:</b> отзывы и сообщения об ошибках хранятся в нашей базе данных, их видит только команда разработчиков.</li>
+<li><b>Онлайн-игра:</b> во время боя ваши игровые действия и никнейм в реальном времени передаются игрокам той же комнаты через публичные серверы-ретрансляторы MQTT. Не указывайте личные данные в никнейме и чате.</li>
+</ul>
+<h2>2. Сторонние сервисы</h2>
+<ul>
+<li><b>Google Firebase</b> (вход, облачные сохранения) и <b>Google Analytics 4</b> (статистика использования)</li>
+<li><b>Cloudflare Web Analytics</b> (статистика посещений без cookie)</li>
+<li><b>Cloudflare Workers</b>: определяет вашу страну или регион по подключению (сохраняется только двухбуквенный код страны для статистики по странам; IP-адрес не хранится).</li>
+<li><b>Пиксель Meta</b>: измеряет эффективность нашей рекламы в Facebook/Instagram — например, сколько людей пришло по объявлению, начало или закончило бой. Мы также используем его для <b>ретаргетинга</b> — показа рекламы SpalaCat в Facebook/Instagram тем, кто уже заходил на сайт. В Meta передаются данные браузера, случайный идентификатор устройства и игровые события (например, начало боя), но не ваше имя и не e-mail. Meta может использовать эти данные по своим правилам. Наша реклама показывается только взрослым.</li>
+<li><b>PayPal</b>: обрабатывает пожертвования. Данные карты и платежа обрабатывает PayPal, мы их не видим; мы получаем только статус платежа, сумму и валюту.</li>
+<li><b>GitHub Pages</b>: хостинг сайта; могут сохраняться стандартные журналы сервера (например, IP-адреса).</li>
+</ul>
+<p>У каждого сервиса своя политика конфиденциальности. Мы не продаём ваши персональные данные.</p>
+<h2>3. Cookie и похожие технологии</h2>
+<p>Игра хранит прогресс и настройки в хранилище браузера (localStorage). Google Analytics и пиксель Meta могут использовать cookie или похожие технологии. Их можно заблокировать или удалить в настройках браузера — большая часть игры продолжит работать.</p><h3>Отказ от использования для рекламы</h3><p>Нажмите кнопку ниже, и этот браузер больше не будет загружать пиксель Meta и попадать в списки ретаргетинга; игра работает как обычно. Если браузер отправляет сигнал Global Privacy Control (GPC), отказ включается автоматически. После смены браузера или очистки его данных нажмите кнопку ещё раз. Рекламу, которую вы видите, можно также настроить в <a href="https://www.facebook.com/adpreferences/" rel="noopener">рекламных предпочтениях</a> Facebook.</p><p class="adopt" data-off="выключено (не используется для рекламы)" data-on="включено" data-boff="Отключить использование для рекламы" data-bon="Включить снова"><span class="mut">Сейчас: <b class="st"></b></span> <button type="button"></button></p>
+<h2>4. Дети</h2>
+<p>Игра подходит для любого возраста, но не предназначена для детей младше 13 лет, и мы сознательно не собираем их персональные данные. Пожертвования должен делать взрослый. Если вы считаете, что мы получили персональные данные ребёнка, свяжитесь с нами — мы их удалим.</p>
+<h2>5. Хранение и удаление</h2>
+<p>Данные аккаунтов с входом хранятся, пока вы не попросите их удалить. Данные игры без входа есть только в вашем браузере и удаляются вместе с данными браузера. Чтобы удалить аккаунт и связанные данные, напишите нам; мы ответим в течение 30 дней.</p>
+<h2>6. Ваши права</h2>
+<p>Вы можете запросить доступ к своим персональным данным, их исправление или удаление, а также потребовать прекратить их использование. В зависимости от места проживания (например, по GDPR в ЕС или по законам вашей страны) у вас могут быть и другие права.</p>
+<h2>7. Контакты</h2>
+<p>E-mail: <a href="mailto:hello@spalacat.com">hello@spalacat.com</a></p>
+<p class="mut">Если политика изменится, мы обновим дату на этой странице.</p>
+</div>
+</section>
+
+<section id="tr" lang="tr">
+<h1>Gizlilik Politikası</h1>
+<p class="mut">Son güncelleme: 4 Aralık 2026</p>
+<div class="card">
+<p>SpalaCat (“oyun”, spalacat.com) ücretsiz bir tarayıcı oyunudur. Bu politika hangi verileri topladığımızı, nasıl kullandığımızı ve onları nasıl yönetebileceğini açıklar.</p>
+<h2>1. Topladığımız veriler</h2>
+<ul>
+<li><b>Giriş yapmadan oynayabilirsin.</b> Bu durumda kim olduğunu bilmeyiz. Oyun, ayarlarını ve ilerlemeni korumak ve tekrar ziyaretleri saymak için tarayıcına (localStorage) rastgele bir cihaz kimliği ve ilerlemeni kaydeder.</li>
+<li><b>Giriş yaparsan (Google veya Facebook):</b> Google Firebase Authentication üzerinden hesap kimliğini, görünen adını, profil fotoğrafı URL’sini ve giriş yöntemini alırız; bunları ilerlemeni, arkadaşlarını ve sıralamanı kaydetmek için kullanırız. Şifreni asla almayız.</li>
+<li><b>Oyun verileri:</b> oynanan modlar, maç sayısı, oyun süresi, yükleme hızı, cihaz türü (bilgisayar/telefon), tarayıcı dili ve geldiğin bağlantı (örneğin reklamların utm parametreleri) gibi. Neyin eğlenceli olduğunu ve neyin düzeltilmesi gerektiğini anlamak için kullanırız.</li>
+<li><b>Bize gönderdiğin mesajlar:</b> geri bildirimler ve hata raporları veritabanımızda saklanır, yalnızca geliştirme ekibi görebilir.</li>
+<li><b>Çevrimiçi çok oyunculu:</b> maç sırasında oyun içi hareketlerin ve takma adın, herkese açık MQTT aktarım sunucuları üzerinden aynı odadaki oyunculara anlık iletilir. Takma adına veya sohbete kişisel bilgi yazma.</li>
+</ul>
+<h2>2. Üçüncü taraf hizmetler</h2>
+<ul>
+<li><b>Google Firebase</b> (giriş, bulut kaydı) ve <b>Google Analytics 4</b> (kullanım istatistikleri)</li>
+<li><b>Cloudflare Web Analytics</b> (çerez kullanmayan trafik istatistikleri)</li>
+<li><b>Cloudflare Workers</b>: bağlantıdan ülkeni veya bölgeni belirler (ülke bazlı istatistik için yalnızca iki harfli ülke kodu saklanır; IP adresi saklanmaz).</li>
+<li><b>Meta Pikseli</b>: Facebook/Instagram reklamlarımızın sonuçlarını ölçer; örneğin kaç kişinin reklamdan geldiğini, maça başladığını veya bitirdiğini. Ayrıca <b>yeniden pazarlama</b> için kullanırız: bu siteyi ziyaret etmiş kişilere Facebook/Instagram’da SpalaCat reklamları göstermek. Meta’ya giden; tarayıcı bilgileri, bu cihazın rastgele kimliği ve oyun olaylarıdır (maç başlatma gibi), adın veya e-postan değildir. Meta bu verileri kendi politikalarına göre kullanabilir. Reklamlarımız yalnızca yetişkinlere gösterilir.</li>
+<li><b>PayPal</b>: bağışları işler. Kart ve ödeme bilgilerini PayPal yönetir, biz asla göremeyiz; yalnızca ödemenin tamamlanıp tamamlanmadığını, tutarı ve para birimini alırız.</li>
+<li><b>GitHub Pages</b>: siteyi barındırır ve standart sunucu kayıtları (IP adresleri gibi) tutabilir.</li>
+</ul>
+<p>Her hizmetin kendi gizlilik politikası vardır. Kişisel verilerini satmayız.</p>
+<h2>3. Çerezler ve benzeri teknolojiler</h2>
+<p>Oyun, ilerleme ve ayarlar için tarayıcı depolamasını (localStorage) kullanır. Google Analytics ve Meta Pikseli çerez veya benzeri teknolojiler kullanabilir. Bunları tarayıcı ayarlarından engelleyebilir veya silebilirsin; oyunun büyük bölümü çalışmaya devam eder.</p><h3>Reklam amaçlı kullanımı kapat</h3><p>Aşağıdaki düğmeye basarsan bu tarayıcı artık Meta Pikseli’ni yüklemez ve yeniden pazarlama listelerine eklenmez; oyun her zamanki gibi çalışır. Tarayıcın Global Privacy Control (GPC) sinyali gönderiyorsa bu otomatik olarak kapanır. Tarayıcı değiştirirsen veya tarayıcı verilerini silersen tekrar bas. Gördüğün reklamları Facebook’un <a href="https://www.facebook.com/adpreferences/" rel="noopener">reklam tercihleri</a> bölümünden de yönetebilirsin.</p><p class="adopt" data-off="kapalı (reklam için kullanılmıyor)" data-on="açık" data-boff="Reklam amaçlı kullanımı kapat" data-bon="Tekrar aç"><span class="mut">Şu an: <b class="st"></b></span> <button type="button"></button></p>
+<h2>4. Çocuklar</h2>
+<p>Oyun her yaşa uygundur ancak 13 yaşından küçük çocuklara yönelik değildir ve çocuklardan bilerek kişisel veri toplamayız. Bağışlar bir yetişkin tarafından yapılmalıdır. Bir çocuğun kişisel verilerini aldığımızı düşünüyorsan bize ulaş, sileriz.</p>
+<h2>5. Saklama ve silme</h2>
+<p>Giriş yapılmış hesapların verileri, silinmesini isteyene kadar saklanır. Giriş yapmadan oynamaya ait veriler yalnızca tarayıcında bulunur ve tarayıcı verilerini silince kaybolur. Hesabını ve ilgili verileri sildirmek için bize e-posta gönder; 30 gün içinde yanıt veririz.</p>
+<h2>6. Hakların</h2>
+<p>Kişisel verilerine erişmeyi, düzeltilmesini veya silinmesini ya da kullanılmasının durdurulmasını isteyebilirsin. Yaşadığın yere göre (örneğin KVKK veya AB GDPR kapsamında) ek hakların olabilir.</p>
+<h2>7. İletişim</h2>
+<p>E-posta: <a href="mailto:hello@spalacat.com">hello@spalacat.com</a></p>
+<p class="mut">Bu politika değişirse bu sayfadaki tarihi güncelleriz.</p>
+</div>
+</section>
+
+<section id="id" lang="id">
+<h1>Kebijakan Privasi</h1>
+<p class="mut">Terakhir diperbarui: 4 Desember 2026</p>
+<div class="card">
+<p>SpalaCat (“game ini”, spalacat.com) adalah game browser gratis. Kebijakan ini menjelaskan data apa yang kami kumpulkan, bagaimana kami menggunakannya, dan bagaimana kamu bisa mengaturnya.</p>
+<h2>1. Data yang kami kumpulkan</h2>
+<ul>
+<li><b>Kamu bisa bermain tanpa masuk akun.</b> Dalam hal ini kami tidak tahu siapa kamu. Game menyimpan ID perangkat acak dan progresmu di browser (localStorage) untuk menyimpan pengaturan dan progres serta menghitung kunjungan ulang.</li>
+<li><b>Jika kamu masuk (Google atau Facebook):</b> melalui Google Firebase Authentication kami menerima ID akun, nama tampilan, URL foto profil, dan metode masuk, untuk menyimpan progres, teman, dan peringkatmu. Kami tidak pernah menerima kata sandimu.</li>
+<li><b>Data permainan:</b> misalnya mode yang dimainkan, jumlah pertandingan, waktu bermain, kecepatan memuat, jenis perangkat (komputer/ponsel), bahasa browser, dan tautan asal kunjungan (misalnya parameter utm iklan). Kami memakainya untuk memahami apa yang seru dan apa yang perlu diperbaiki.</li>
+<li><b>Pesan yang kamu kirim:</b> masukan dan laporan bug disimpan di database kami dan hanya bisa dilihat tim pengembang.</li>
+<li><b>Multiplayer online:</b> selama pertandingan, aksi dalam game dan nama panggilanmu dikirim secara real-time ke pemain di room yang sama melalui server relay MQTT publik. Jangan menulis data pribadi di nama panggilan atau chat.</li>
+</ul>
+<h2>2. Layanan pihak ketiga</h2>
+<ul>
+<li><b>Google Firebase</b> (masuk akun, simpanan cloud) dan <b>Google Analytics 4</b> (statistik penggunaan)</li>
+<li><b>Cloudflare Web Analytics</b> (statistik kunjungan tanpa cookie)</li>
+<li><b>Cloudflare Workers</b>: menentukan negara atau wilayahmu dari koneksi (hanya kode negara dua huruf yang disimpan, untuk statistik per negara; alamat IP tidak disimpan).</li>
+<li><b>Meta Pixel</b>: mengukur hasil iklan Facebook/Instagram kami, misalnya berapa orang yang datang dari iklan, memulai, atau menyelesaikan pertandingan. Kami juga memakainya untuk <b>remarketing</b>: menampilkan iklan SpalaCat di Facebook/Instagram kepada orang yang pernah mengunjungi situs ini. Yang dikirim ke Meta adalah informasi browser, ID acak perangkat ini, dan event game (seperti memulai pertandingan), bukan nama atau emailmu. Meta dapat menggunakan data ini sesuai kebijakannya sendiri. Iklan kami hanya ditampilkan kepada orang dewasa.</li>
+<li><b>PayPal</b>: memproses donasi. Data kartu dan pembayaran ditangani PayPal dan tidak pernah kami lihat; kami hanya menerima status pembayaran, jumlah, dan mata uang.</li>
+<li><b>GitHub Pages</b>: menghosting situs dan mungkin menyimpan log server standar (seperti alamat IP).</li>
+</ul>
+<p>Setiap layanan punya kebijakan privasinya sendiri. Kami tidak menjual data pribadimu.</p>
+<h2>3. Cookie dan teknologi serupa</h2>
+<p>Game memakai penyimpanan browser (localStorage) untuk progres dan pengaturan. Google Analytics dan Meta Pixel dapat memakai cookie atau teknologi serupa. Kamu bisa memblokir atau menghapusnya di pengaturan browser; sebagian besar game tetap berjalan.</p><h3>Tolak penggunaan untuk iklan</h3><p>Tekan tombol di bawah, dan browser ini tidak akan lagi memuat Meta Pixel atau dimasukkan ke daftar remarketing; game tetap bisa dimainkan seperti biasa. Ini juga otomatis mati jika browsermu mengirim Global Privacy Control (GPC). Jika ganti browser atau menghapus data browser, tekan lagi. Kamu juga bisa mengatur iklan yang kamu lihat di <a href="https://www.facebook.com/adpreferences/" rel="noopener">preferensi iklan</a> Facebook.</p><p class="adopt" data-off="mati (tidak dipakai untuk iklan)" data-on="aktif" data-boff="Matikan penggunaan untuk iklan" data-bon="Aktifkan lagi"><span class="mut">Sekarang: <b class="st"></b></span> <button type="button"></button></p>
+<h2>4. Anak-anak</h2>
+<p>Game ini cocok untuk semua umur, tetapi tidak ditujukan untuk anak di bawah 13 tahun, dan kami tidak dengan sengaja mengumpulkan data pribadi anak. Donasi harus dilakukan oleh orang dewasa. Jika kamu yakin kami menerima data pribadi anak, hubungi kami dan kami akan menghapusnya.</p>
+<h2>5. Penyimpanan dan penghapusan</h2>
+<p>Data akun yang masuk disimpan sampai kamu meminta penghapusan. Data bermain tanpa masuk hanya ada di browsermu dan terhapus saat data browser dihapus. Untuk menghapus akun dan data terkait, kirim email kepada kami; kami membalas dalam 30 hari.</p>
+<h2>6. Hak-hakmu</h2>
+<p>Kamu bisa meminta akses, perbaikan, atau penghapusan data pribadimu, atau meminta kami berhenti menggunakannya. Tergantung tempat tinggalmu (misalnya berdasarkan UU Pelindungan Data Pribadi atau GDPR Uni Eropa), kamu mungkin punya hak tambahan.</p>
+<h2>7. Kontak</h2>
+<p>Email: <a href="mailto:hello@spalacat.com">hello@spalacat.com</a></p>
+<p class="mut">Jika kebijakan ini berubah, kami akan memperbarui tanggal di halaman ini.</p>
+</div>
+</section>
+
+<section id="vi" lang="vi">
+<h1>Chính sách quyền riêng tư</h1>
+<p class="mut">Cập nhật lần cuối: 4 tháng 12 năm 2026</p>
+<div class="card">
+<p>SpalaCat (“trò chơi”, spalacat.com) là một trò chơi miễn phí trên trình duyệt. Chính sách này giải thích chúng tôi thu thập dữ liệu gì, dùng như thế nào và bạn có thể quản lý ra sao.</p>
+<h2>1. Dữ liệu chúng tôi thu thập</h2>
+<ul>
+<li><b>Bạn có thể chơi mà không cần đăng nhập.</b> Khi đó chúng tôi không biết bạn là ai. Trò chơi lưu một mã thiết bị ngẫu nhiên và tiến trình của bạn trong trình duyệt (localStorage) để giữ cài đặt, tiến trình và thống kê lượt quay lại.</li>
+<li><b>Nếu bạn đăng nhập (Google hoặc Facebook):</b> qua Google Firebase Authentication, chúng tôi nhận mã tài khoản, tên hiển thị, đường dẫn ảnh đại diện và cách đăng nhập để lưu tiến trình, bạn bè và bảng xếp hạng. Chúng tôi không bao giờ nhận mật khẩu của bạn.</li>
+<li><b>Dữ liệu chơi:</b> ví dụ chế độ đã chơi, số trận, thời gian chơi, tốc độ tải, loại thiết bị (máy tính/điện thoại), ngôn ngữ trình duyệt và đường dẫn bạn đến từ đâu (ví dụ tham số utm của quảng cáo). Chúng tôi dùng để biết chỗ nào vui và chỗ nào cần sửa.</li>
+<li><b>Tin nhắn bạn gửi cho chúng tôi:</b> góp ý và báo lỗi được lưu trong cơ sở dữ liệu, chỉ đội phát triển xem được.</li>
+<li><b>Chơi mạng nhiều người:</b> trong trận, thao tác trong game và biệt danh của bạn được truyền theo thời gian thực tới người chơi cùng phòng qua các máy chủ chuyển tiếp MQTT công khai. Đừng ghi thông tin cá nhân vào biệt danh hay khung chat.</li>
+</ul>
+<h2>2. Dịch vụ bên thứ ba</h2>
+<ul>
+<li><b>Google Firebase</b> (đăng nhập, lưu trên đám mây) và <b>Google Analytics 4</b> (thống kê sử dụng)</li>
+<li><b>Cloudflare Web Analytics</b> (thống kê lượt truy cập không dùng cookie)</li>
+<li><b>Cloudflare Workers</b>: xác định quốc gia hoặc khu vực của bạn từ kết nối (chỉ lưu mã quốc gia hai chữ cái để thống kê theo quốc gia; không lưu địa chỉ IP).</li>
+<li><b>Meta Pixel</b>: đo hiệu quả quảng cáo Facebook/Instagram, ví dụ bao nhiêu người vào từ quảng cáo, bắt đầu hoặc chơi xong một trận. Chúng tôi cũng dùng để <b>tiếp thị lại</b>: hiển thị quảng cáo SpalaCat trên Facebook/Instagram cho người từng ghé trang này. Dữ liệu gửi cho Meta là thông tin trình duyệt, mã ngẫu nhiên của thiết bị này và sự kiện trong game (như bắt đầu trận), không có tên hay email của bạn. Meta có thể dùng dữ liệu này theo chính sách riêng. Quảng cáo của chúng tôi chỉ hiển thị cho người trưởng thành.</li>
+<li><b>PayPal</b>: xử lý tiền ủng hộ. Thông tin thẻ và thanh toán do PayPal xử lý, chúng tôi không bao giờ thấy; chúng tôi chỉ nhận trạng thái thanh toán, số tiền và loại tiền.</li>
+<li><b>GitHub Pages</b>: lưu trữ trang web và có thể ghi nhật ký máy chủ thông thường (như địa chỉ IP).</li>
+</ul>
+<p>Mỗi dịch vụ có chính sách quyền riêng tư riêng. Chúng tôi không bán dữ liệu cá nhân của bạn.</p>
+<h2>3. Cookie và công nghệ tương tự</h2>
+<p>Trò chơi dùng bộ nhớ trình duyệt (localStorage) để lưu tiến trình và cài đặt. Google Analytics và Meta Pixel có thể dùng cookie hoặc công nghệ tương tự. Bạn có thể chặn hoặc xóa chúng trong cài đặt trình duyệt; phần lớn trò chơi vẫn hoạt động.</p><h3>Không dùng dữ liệu của tôi cho quảng cáo</h3><p>Bấm nút bên dưới, trình duyệt này sẽ không tải Meta Pixel nữa và không bị đưa vào danh sách tiếp thị lại; trò chơi vẫn chơi bình thường. Tính năng này cũng tự tắt khi trình duyệt gửi Global Privacy Control (GPC). Nếu đổi trình duyệt hoặc xóa dữ liệu trình duyệt, hãy bấm lại. Bạn cũng có thể quản lý quảng cáo mình thấy trong phần <a href="https://www.facebook.com/adpreferences/" rel="noopener">tùy chọn quảng cáo</a> của Facebook.</p><p class="adopt" data-off="đã tắt (không dùng cho quảng cáo)" data-on="đang bật" data-boff="Tắt dùng cho quảng cáo" data-bon="Bật lại"><span class="mut">Hiện tại: <b class="st"></b></span> <button type="button"></button></p>
+<h2>4. Trẻ em</h2>
+<p>Trò chơi phù hợp mọi lứa tuổi nhưng không dành riêng cho trẻ dưới 13 tuổi, và chúng tôi không cố ý thu thập dữ liệu cá nhân của trẻ em. Việc ủng hộ phải do người lớn thực hiện. Nếu bạn cho rằng chúng tôi đã nhận dữ liệu cá nhân của trẻ em, hãy liên hệ để chúng tôi xóa.</p>
+<h2>5. Lưu trữ và xóa</h2>
+<p>Dữ liệu tài khoản đã đăng nhập được giữ đến khi bạn yêu cầu xóa. Dữ liệu chơi không đăng nhập chỉ nằm trong trình duyệt của bạn và sẽ mất khi bạn xóa dữ liệu trình duyệt. Muốn xóa tài khoản và dữ liệu liên quan, hãy gửi email cho chúng tôi; chúng tôi phản hồi trong vòng 30 ngày.</p>
+<h2>6. Quyền của bạn</h2>
+<p>Bạn có thể yêu cầu xem, sửa, xóa dữ liệu cá nhân hoặc yêu cầu ngừng sử dụng. Tùy nơi bạn sống (ví dụ theo Nghị định 13/2023/NĐ-CP của Việt Nam hoặc GDPR của EU), bạn có thể có thêm quyền khác.</p>
+<h2>7. Liên hệ</h2>
+<p>Email: <a href="mailto:hello@spalacat.com">hello@spalacat.com</a></p>
+<p class="mut">Khi chính sách thay đổi, chúng tôi sẽ cập nhật ngày trên trang này.</p>
+</div>
+</section>
+
+<section id="th" lang="th">
+<h1>นโยบายความเป็นส่วนตัว</h1>
+<p class="mut">อัปเดตล่าสุด: 4 ธันวาคม 2026</p>
+<div class="card">
+<p>SpalaCat (“เกม”, spalacat.com) เป็นเกมฟรีบนเบราว์เซอร์ นโยบายนี้อธิบายว่าเราเก็บข้อมูลอะไร ใช้อย่างไร และคุณจัดการข้อมูลได้อย่างไร</p>
+<h2>1. ข้อมูลที่เราเก็บ</h2>
+<ul>
+<li><b>เล่นได้โดยไม่ต้องเข้าสู่ระบบ</b> ในกรณีนี้เราไม่รู้ว่าคุณเป็นใคร เกมจะบันทึกรหัสอุปกรณ์แบบสุ่มและความคืบหน้าไว้ในเบราว์เซอร์ (localStorage) เพื่อเก็บการตั้งค่า ความคืบหน้า และนับการกลับมาเล่น</li>
+<li><b>หากเข้าสู่ระบบ (Google หรือ Facebook):</b> ผ่าน Google Firebase Authentication เราจะได้รับรหัสบัญชี ชื่อที่แสดง URL รูปโปรไฟล์ และวิธีเข้าสู่ระบบ เพื่อบันทึกความคืบหน้า เพื่อน และอันดับ เราไม่เคยได้รับรหัสผ่านของคุณ</li>
+<li><b>ข้อมูลการเล่น:</b> เช่น โหมดที่เล่น จำนวนแมตช์ เวลาเล่น ความเร็วในการโหลด ประเภทอุปกรณ์ (คอมพิวเตอร์/มือถือ) ภาษาเบราว์เซอร์ และลิงก์ที่คุณเข้ามา (เช่น พารามิเตอร์ utm ของโฆษณา) เราใช้เพื่อดูว่าตรงไหนสนุกและตรงไหนต้องปรับปรุง</li>
+<li><b>ข้อความที่คุณส่งถึงเรา:</b> คำติชมและการแจ้งบั๊กจะเก็บไว้ในฐานข้อมูลของเรา และมีเพียงทีมพัฒนาที่เห็นได้</li>
+<li><b>เล่นออนไลน์หลายคน:</b> ระหว่างแมตช์ การกระทำในเกมและชื่อเล่นของคุณจะถูกส่งแบบเรียลไทม์ไปยังผู้เล่นในห้องเดียวกันผ่านเซิร์ฟเวอร์รีเลย์ MQTT สาธารณะ โปรดอย่าใส่ข้อมูลส่วนตัวในชื่อเล่นหรือแชต</li>
+</ul>
+<h2>2. บริการของบุคคลที่สาม</h2>
+<ul>
+<li><b>Google Firebase</b> (เข้าสู่ระบบ บันทึกบนคลาวด์) และ <b>Google Analytics 4</b> (สถิติการใช้งาน)</li>
+<li><b>Cloudflare Web Analytics</b> (สถิติผู้เข้าชมแบบไม่ใช้คุกกี้)</li>
+<li><b>Cloudflare Workers</b>: ระบุประเทศหรือภูมิภาคของคุณจากการเชื่อมต่อ (เก็บเฉพาะรหัสประเทศสองตัวอักษรเพื่อทำสถิติรายประเทศ ไม่เก็บที่อยู่ IP)</li>
+<li><b>Meta Pixel</b>: วัดผลโฆษณาบน Facebook/Instagram เช่น มีกี่คนเข้ามาจากโฆษณา เริ่มหรือเล่นจบแมตช์ เรายังใช้สำหรับ<b>รีมาร์เก็ตติ้ง</b> คือแสดงโฆษณา SpalaCat บน Facebook/Instagram ให้คนที่เคยเข้าเว็บนี้ ข้อมูลที่ส่งให้ Meta คือข้อมูลเบราว์เซอร์ รหัสสุ่มของอุปกรณ์นี้ และเหตุการณ์ในเกม (เช่น เริ่มแมตช์) ไม่มีชื่อหรืออีเมลของคุณ Meta อาจใช้ข้อมูลนี้ตามนโยบายของตนเอง โฆษณาของเราแสดงเฉพาะผู้ใหญ่</li>
+<li><b>PayPal</b>: ดำเนินการรับเงินสนับสนุน ข้อมูลบัตรและการชำระเงินจัดการโดย PayPal เราไม่เห็นข้อมูลเหล่านั้น เราได้รับเพียงสถานะการชำระเงิน จำนวนเงิน และสกุลเงิน</li>
+<li><b>GitHub Pages</b>: โฮสต์เว็บไซต์ และอาจเก็บบันทึกเซิร์ฟเวอร์ทั่วไป (เช่น ที่อยู่ IP)</li>
+</ul>
+<p>แต่ละบริการมีนโยบายความเป็นส่วนตัวของตนเอง เราไม่ขายข้อมูลส่วนบุคคลของคุณ</p>
+<h2>3. คุกกี้และเทคโนโลยีที่คล้ายกัน</h2>
+<p>เกมใช้พื้นที่จัดเก็บของเบราว์เซอร์ (localStorage) เพื่อบันทึกความคืบหน้าและการตั้งค่า Google Analytics และ Meta Pixel อาจใช้คุกกี้หรือเทคโนโลยีที่คล้ายกัน คุณสามารถบล็อกหรือลบได้ในการตั้งค่าเบราว์เซอร์ และยังเล่นเกมได้เกือบทั้งหมด</p><h3>ไม่ให้ใช้ข้อมูลเพื่อโฆษณา</h3><p>กดปุ่มด้านล่าง แล้วเบราว์เซอร์นี้จะไม่โหลด Meta Pixel อีกและจะไม่ถูกเพิ่มในรายการรีมาร์เก็ตติ้ง เกมยังเล่นได้ตามปกติ และจะปิดให้อัตโนมัติเมื่อเบราว์เซอร์ส่งสัญญาณ Global Privacy Control (GPC) หากเปลี่ยนเบราว์เซอร์หรือล้างข้อมูลเบราว์เซอร์ ให้กดอีกครั้ง คุณยังจัดการโฆษณาที่เห็นได้ที่<a href="https://www.facebook.com/adpreferences/" rel="noopener">การตั้งค่าโฆษณา</a>ของ Facebook</p><p class="adopt" data-off="ปิดอยู่ (ไม่ใช้เพื่อโฆษณา)" data-on="เปิดอยู่" data-boff="ปิดการใช้เพื่อโฆษณา" data-bon="เปิดอีกครั้ง"><span class="mut">ตอนนี้: <b class="st"></b></span> <button type="button"></button></p>
+<h2>4. เด็ก</h2>
+<p>เกมนี้เหมาะกับทุกวัย แต่ไม่ได้ออกแบบมาสำหรับเด็กอายุต่ำกว่า 13 ปี และเราไม่ได้ตั้งใจเก็บข้อมูลส่วนบุคคลของเด็ก การสนับสนุนต้องทำโดยผู้ใหญ่ หากคุณเชื่อว่าเราได้รับข้อมูลส่วนบุคคลของเด็ก โปรดติดต่อเรา เราจะลบให้</p>
+<h2>5. การเก็บรักษาและการลบ</h2>
+<p>ข้อมูลของบัญชีที่เข้าสู่ระบบจะเก็บไว้จนกว่าคุณจะขอให้ลบ ข้อมูลการเล่นโดยไม่เข้าสู่ระบบมีอยู่เฉพาะในเบราว์เซอร์ และจะหายไปเมื่อคุณล้างข้อมูลเบราว์เซอร์ หากต้องการลบบัญชีและข้อมูลที่เกี่ยวข้อง โปรดส่งอีเมลถึงเรา เราจะตอบกลับภายใน 30 วัน</p>
+<h2>6. สิทธิ์ของคุณ</h2>
+<p>คุณสามารถขอเข้าถึง แก้ไข หรือลบข้อมูลส่วนบุคคล หรือขอให้หยุดใช้ข้อมูลได้ ขึ้นอยู่กับที่ที่คุณอาศัยอยู่ (เช่น ตาม พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล (PDPA) หรือ GDPR ของสหภาพยุโรป) คุณอาจมีสิทธิ์เพิ่มเติม</p>
+<h2>7. ติดต่อเรา</h2>
+<p>อีเมล: <a href="mailto:hello@spalacat.com">hello@spalacat.com</a></p>
+<p class="mut">หากนโยบายนี้เปลี่ยนแปลง เราจะอัปเดตวันที่ในหน้านี้</p>
+</div>
+</section>
 </main>
 <script>
 (function () {
   var q = (location.search.match(/[?&]lang=([a-z-]+)/i) || [])[1] || '';
   var s = ''; try { s = localStorage.getItem('sc-lang') || ''; } catch (e) {}
   var n = (q || s || navigator.language || 'en').toLowerCase();
-  var l = /^zh/.test(n) ? 'zh' : /^ja/.test(n) ? 'ja' : 'en';
-  function show(x) { ['zh', 'en', 'ja'].forEach(function (k) { document.getElementById(k).classList.toggle('on', k === x); }); [].forEach.call(document.querySelectorAll('nav button'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-l') === x ? 'true' : 'false'); }); document.documentElement.lang = x === 'zh' ? 'zh-Hant' : x; }
+  // Yen 12-10 全語言盤查：15 種語言都有（和遊戲一樣：台港澳、繁體 → 繁體；其他中文 → 简体；其餘看前兩個字母，對不上就英文）
+  var L = ['zh', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it', 'ru', 'tr', 'id', 'vi', 'th'];
+  var l = L.indexOf(q) >= 0 ? q : L.indexOf(s) >= 0 ? s : /^zh/.test(n) ? (/hant|-tw|-hk|-mo/.test(n) ? 'zh' : 'zh-Hans') : L.indexOf(n.split('-')[0] === 'in' ? 'id' : n.split('-')[0]) >= 0 ? (n.split('-')[0] === 'in' ? 'id' : n.split('-')[0]) : 'en';
+  function show(x) { L.forEach(function (k) { document.getElementById(k).classList.toggle('on', k === x); }); [].forEach.call(document.querySelectorAll('nav button'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-l') === x ? 'true' : 'false'); }); document.documentElement.lang = x === 'zh' ? 'zh-Hant' : x; var h = document.querySelector('#' + x.replace('-', '\\-') + ' h1'); if (h) document.title = h.textContent + '｜SpalaCat'; }
   [].forEach.call(document.querySelectorAll('nav button'), function (b) { b.onclick = function () { show(b.getAttribute('data-l')); }; });
   show(l);
   // 不用來投廣告（sc-noads）：web/early.html 看到就不載 Meta 像素（Yen 2026-12-04）
