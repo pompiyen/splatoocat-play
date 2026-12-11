@@ -21,7 +21,7 @@ self.addEventListener('activate', (e) => e.waitUntil((async () => {
   // 背景先存好單機對戰的模型（已經存過的跳過），不擋開遊戲
   try { const a = await caches.open(A); for (const u of PRE) if (!(await a.match(u))) { const r = await fetch(u); if (r.ok) await a.put(u, r); } } catch (x) {}
 })()));
-const OWN = /^\/(cl-[0-9a-f]+\.js|ip3d\/[\w-]+\.glb|music\/[\w-]+\.m4a|(fav)?icon-\d+\.png|manifest\.webmanifest|favicon\.ico)$/;
+const OWN = /^\/((cl|vq)-[0-9a-f]+\.js|lp-[a-z]+-[0-9a-f]+\.js|ip3d\/[\w-]+\.glb|music\/[\w-]+\.m4a|(fav)?icon-\d+\.png|manifest\.webmanifest|favicon\.ico)$/;
 function asset(e, r, u) {
   e.respondWith((async () => {
     const c = await caches.open(A), key = u.origin === location.origin ? u.pathname : r.url;
