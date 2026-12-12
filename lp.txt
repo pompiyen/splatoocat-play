@@ -1,3 +1,4 @@
+vq-1ad9ecbf2c.js
 lp-de-31240fd9cc.js
 lp-es-3cf640332c.js
 lp-fr-55c4a6f5ed.js
@@ -8,4 +9,4 @@ lp-ru-3b66d70548.js
 lp-th-a2284bae3f.js
 lp-tr-2b864c87b7.js
 lp-vi-30611aeaa7.js
-vq-1ad9ecbf2c.js
+vq-3b9e37ab04.js
