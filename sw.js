@@ -7,11 +7,10 @@
 // 其他同網站的檔案（新造型模型 ip3d/*.glb、音樂 music/*.m4a、圖示、manifest）和 Google 字型：
 // - 有網路時照樣問網站（cache: 'no-cache'，沒變只回 304），拿到就順便存一份，所以舊的永遠不會擋住新的
 // - 沒網路或 4 秒沒回應：用存著的那份
-// - 單機對戰要用的六隻 Q 版模型，第一次裝好這個快取時就先在背景存好
 // 不管：登入中繼頁（/__/auth/）、v.txt、Firebase／Firestore／分析、連線中繼站（都是別的網站或要即時的資料）。
 // 出問題時網址加 ?nosw 會把這個快取整個移除（09q_perf.js）
 const C = 'sc-page-v1', KEY = '/', A = 'sc-asset-v1';
-const PRE = ['mao', 'shuang', 'banban', 'taro', 'mochi', 'meiqiu'].map((k) => '/ip3d/' + k + '_q.glb');
+const PRE = []; // Yen 12-15「清掉」：Q 版模型試作頁（?ip3d）收掉，不再先下載六隻 Q 版模型（每位新玩家省一份背景下載）
 const FONT = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
 // 試玩報告 v317（M2）：安裝時就先存好首頁（通常直接用瀏覽器剛下載的那份），第 2 次打開就能秒開，不用等到第 3 次
 self.addEventListener('install', (e) => e.waitUntil(caches.open(C).then((c) => c.match(KEY).then((h) => h || c.add(KEY))).catch(() => {}).then(() => self.skipWaiting())));
