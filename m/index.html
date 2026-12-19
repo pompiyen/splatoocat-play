@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<title>彩貓大戰 SpalaCat</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="robots" content="noindex"><link rel="canonical" href="https://spalacat.com/">
+<meta name="theme-color" content="#1b1033"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="彩貓大戰">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon-180.png?v=2"><link rel="icon" href="/favicon.ico" sizes="48x48">
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#1b1033;overscroll-behavior:none}
+#scf{position:fixed;left:0;top:0;width:100%;height:100%;border:0;display:block;background:#1b1033;transform-origin:0 0}
+#scp{position:fixed;left:env(safe-area-inset-left,0px);top:env(safe-area-inset-top,0px);right:env(safe-area-inset-right,0px);bottom:env(safe-area-inset-bottom,0px);visibility:hidden;pointer-events:none}</style>
+</head><body><div id="scp"></div>
+<iframe id="scf" title="彩貓大戰" allow="fullscreen; screen-wake-lock; autoplay; clipboard-read; clipboard-write; web-share; payment; accelerometer; gyroscope; magnetometer" allowfullscreen></iframe>
+<script>
+/* 手機永遠橫的畫面（Yen 2026-12-19「直的拿积分赛按不到开始配对…不要提示转向，手机就只用横的」）
+   手機打開 spalacat.com 時，首頁最前面的小程式（web/build.py 的 SHELL，在 <head> 最前面）馬上換到這一頁 /m/；這一頁只是外框，遊戲在 iframe 裡跑（網址就是原本的首頁，參數照帶）。
+   直拿時外框把 iframe 做成「橫的大小」再整個轉 90 度：iframe 裡看到的永遠是橫的畫面（innerWidth、CSS 的 orientation、觸控座標都是橫的），
+   遊戲不用改，直拿也不會跑出直式版面、按鈕不會被藏住；玩家把手機轉過來就是正常的橫向畫面。手機真的轉成橫的時，外框不轉，iframe 照原樣鋪滿。
+   iPhone 沒辦法用程式鎖方向，這是不跳提示的做法；Android 第一次點畫面時會進全螢幕、鎖橫向（09_ui.js 對這個外框做）。
+   瀏海、底部橫條：用 #scp（四邊是 env(safe-area-inset-*)）量出安全區，iframe 放在安全區裡。 */
+(function () {
+  var W = window, D = document; W.SC_SHELL = 1;
+  var f = D.getElementById('scf'), probe = D.getElementById('scp');
+  var q = location.search.replace(/([?&])(shell)=[^&]*/g, '$1').replace(/[?&]+$/, '').replace(/\?&+/, '?');
+  f.src = '/' + q + location.hash;
+  var last = '';
+  var lay = function () {
+    var r = probe.getBoundingClientRect(), x = r.left, y = r.top, w = r.width, h = r.height;
+    if (!(w > 0 && h > 0)) { x = 0; y = 0; w = innerWidth; h = innerHeight; }
+    var s = f.style, rot = h > w, key = (rot ? 'p' : 'l') + w + 'x' + h + '@' + x + ',' + y;
+    if (key === last) return; last = key;
+    if (rot) { s.width = h + 'px'; s.height = w + 'px'; s.left = (x + w) + 'px'; s.top = y + 'px'; s.transform = 'rotate(90deg)'; } // 順時針轉：畫面頂端在手機右邊（手機往左轉就是正的）
+    else { s.width = w + 'px'; s.height = h + 'px'; s.left = x + 'px'; s.top = y + 'px'; s.transform = 'none'; }
+    D.documentElement.setAttribute('data-rot', rot ? '1' : '0');
+  };
+  lay();
+  W.addEventListener('resize', lay); W.addEventListener('orientationchange', function () { [100, 400, 900].forEach(function (t) { setTimeout(lay, t); }); });
+  if (W.visualViewport) visualViewport.addEventListener('resize', lay);
+  setInterval(lay, 700);
+  /* iframe 裡換網址（例如自動更新到 ?v=新版）時，外框的網址也跟著改，分享、重新整理都對 */
+  f.addEventListener('load', function () { try { var l = f.contentWindow.location; if (l.pathname === '/') history.replaceState(null, '', '/m/' + l.search + l.hash); } catch (e) {} });
+})();
+</script></body></html>

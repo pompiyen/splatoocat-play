@@ -45,6 +45,11 @@ self.addEventListener('fetch', (e) => {
     if ((u.origin === location.origin && OWN.test(u.pathname) && !u.search) || FONT.test(r.url)) asset(e, r, u);
     return;
   }
+  if (u.origin === location.origin && (u.pathname === '/m/' || u.pathname === '/m/index.html') && !u.searchParams.has('nosw')) { // 2026-12-19 手機外框頁（很小）：先給存著的，背景更新；沒網路也打得開
+    e.respondWith((async () => { const c = await caches.open(C), hit = await c.match('/m/'); const net = fetch(new Request('/m/', { cache: 'no-cache' })).then((res) => { if (res && res.ok && res.type === 'basic') c.put('/m/', res.clone()).catch(() => {}); return res; });
+      if (!hit) return net.catch(() => fetch(r)); e.waitUntil(net.catch(() => {})); return hit; })());
+    return;
+  }
   if (u.origin !== location.origin || !(u.pathname === '/' || u.pathname === '/index.html') || u.searchParams.has('b') || u.searchParams.has('nosw')) return;
   e.respondWith((async () => {
     const c = await caches.open(C), hit = await c.match(KEY), want = u.searchParams.get('v');
