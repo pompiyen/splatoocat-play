@@ -60,6 +60,7 @@ lp-th-a2284bae3f.js
 lp-tr-2b864c87b7.js
 lp-vi-30611aeaa7.js
 vq-2a5426f63a.js
+vq-3d5de78db9.js
 lp-de-8a297915f0.js
 lp-es-647d830182.js
 lp-fr-ce6e4c2e12.js
@@ -71,4 +72,4 @@ lp-th-b2622f58c0.js
 lp-tr-cbbd54eb36.js
 lp-vi-c46f81ff73.js
 lz-c90bf0ecbf.js
-vq-3d5de78db9.js
+vq-12f0478179.js
