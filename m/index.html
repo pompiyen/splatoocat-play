@@ -7,8 +7,10 @@
 <link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon-180.png?v=2"><link rel="icon" href="/favicon.ico" sizes="48x48">
 <style>html,body{margin:0;height:100%;overflow:hidden;background:#1b1033;overscroll-behavior:none}
 #scf{position:fixed;left:0;top:0;width:100%;height:100%;border:0;display:block;background:#1b1033;transform-origin:0 0}
-#scp{position:fixed;left:env(safe-area-inset-left,0px);top:env(safe-area-inset-top,0px);right:env(safe-area-inset-right,0px);bottom:env(safe-area-inset-bottom,0px);visibility:hidden;pointer-events:none}</style>
-</head><body><div id="scp"></div>
+#scp{position:fixed;left:env(safe-area-inset-left,0px);top:env(safe-area-inset-top,0px);right:env(safe-area-inset-right,0px);bottom:env(safe-area-inset-bottom,0px);visibility:hidden;pointer-events:none}
+#sclt{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 8px);transform:translateX(-50%);z-index:5;display:none;align-items:center;gap:10px;max-width:min(560px,calc(100% - 24px));box-sizing:border-box;padding:8px 8px 8px 14px;border-radius:16px;background:#2a2046;border:2px solid #fff7e8;color:#fff7e8;font:800 14px/1.35 system-ui,-apple-system,'PingFang TC',sans-serif;box-shadow:0 4px 0 #ff2f86,0 8px 20px rgba(0,0,0,.4)}
+#sclt.on{display:flex}#sclt b{color:#ffd23f}#sclt button{flex:0 0 auto;width:40px;height:40px;border:0;border-radius:10px;background:rgba(255,255,255,.12);color:#fff7e8;font:900 18px/40px system-ui,sans-serif;padding:0;cursor:pointer}</style>
+</head><body><div id="scp"></div><div id="sclt" role="status"><span></span><button type="button" aria-label="close">✕</button></div>
 <iframe id="scf" title="彩貓大戰" allow="fullscreen; screen-wake-lock; autoplay; clipboard-read; clipboard-write; web-share; payment; accelerometer; gyroscope; magnetometer" allowfullscreen></iframe>
 <script>
 /* 手機永遠橫的畫面（Yen 2026-12-19「直的拿积分赛按不到开始配对…不要提示转向，手机就只用横的」）
@@ -38,5 +40,26 @@
   setInterval(lay, 700);
   /* iframe 裡換網址（例如自動更新到 ?v=新版）時，外框的網址也跟著改，分享、重新整理都對 */
   f.addEventListener('load', function () { try { var l = f.contentWindow.location; if (l.pathname === '/') history.replaceState(null, '', '/m/' + l.search + l.hash); } catch (e) {} });
+  /* 2026-12-20 Yen 選「橫拿時提示開直向鎖定」：iPhone 沒辦法讓網頁鎖方向，真的橫拿時 Safari 會把網址列放到上面、畫面變小。
+     iPhone（不是加到主畫面的）真的橫拿、而且不在對戰中時，上面跳一次小條教玩家開「直向鎖定」；開了以後這個外框會把遊戲轉 90 度，網址列留在側邊。
+     只出現一次（localStorage sc-lock-tip），10 秒自己收、可以按 ✕。 */
+  try {
+    var ios = /iPhone|iPod/.test(navigator.userAgent) && navigator.standalone !== true, tip = D.getElementById('sclt'), shown = 0;
+    if (ios && !localStorage.getItem('sc-lock-tip')) {
+      var zh = /^zh/i.test(navigator.language || '');
+      tip.firstChild.innerHTML = zh ? '畫面可以更大：從右上角往下滑打開控制中心，按<b>「直向鎖定」</b>，手機照樣橫著拿就好' : 'Bigger screen: swipe down from the top-right for Control Center, turn on <b>Portrait Orientation Lock</b>, and keep holding the phone sideways';
+      var hide = function () { tip.className = ''; };
+      tip.lastChild.onclick = hide;
+      var chk = setInterval(function () {
+        if (shown) return clearInterval(chk);
+        if (D.documentElement.getAttribute('data-rot') !== '0') return;
+        var g; try { g = f.contentWindow.SC && f.contentWindow.SC.game; } catch (e) {}
+        var boot; try { boot = f.contentWindow.document.getElementById('boot'); } catch (e) {}
+        if (!boot || !boot.classList.contains('done') || (g && !g.demo && (g.state === 'play' || g.state === 'countdown'))) return;
+        shown = 1; clearInterval(chk); tip.className = 'on'; localStorage.setItem('sc-lock-tip', '1'); setTimeout(hide, 10000);
+        try { f.contentWindow.gtag && f.contentWindow.gtag('event', 'lock_tip'); } catch (e) {}
+      }, 2000);
+    }
+  } catch (e) {}
 })();
 </script></body></html>
